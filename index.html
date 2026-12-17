@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Your MBTI | 16型人格測驗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 導覽列 -->
+    <nav class="navbar">
+        <div class="logo">MBTI ♡ TEST</div>
+        <a href="#home">HOME</a>
+    </nav>
+
+    <!-- 首頁 -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+            <p class="subtitle">DISCOVER YOURSELF</p>
+
+            <h1>探索你的<br>16 型人格</h1>
+
+            <p class="description">
+                你是外向還是內向？<br>
+                理性還是感性？<br>
+                透過 20 道問題，發現你的性格特質。
+            </p>
+
+            <button class="main-btn" onclick="startQuiz()">
+                開始測驗 →
+            </button>
+
+            <p class="notice">約需 3～5 分鐘完成</p>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=900"
+                alt="色彩繽紛的創意藝術"
+            >
+        </div>
+
+    </section>
+
+    <!-- MBTI介紹 -->
+    <section class="intro">
+
+        <p class="subtitle">ABOUT MBTI</p>
+
+        <h2>什麼是 MBTI？</h2>
+
+        <p class="intro-text">
+            MBTI 是一種人格偏好分類架構，
+            透過四個不同的偏好維度，
+            組合出 16 種人格類型。
+            每個人都有自己獨特的思考方式與生活習慣。
+        </p>
+
+        <div class="type-grid">
+
+            <div class="type-card">
+                <span>E / I</span>
+                <h3>能量來源</h3>
+                <p>外向 E / 內向 I</p>
+            </div>
+
+            <div class="type-card">
+                <span>S / N</span>
+                <h3>資訊接收</h3>
+                <p>實感 S / 直覺 N</p>
+            </div>
+
+            <div class="type-card">
+                <span>T / F</span>
+                <h3>決策方式</h3>
+                <p>思考 T / 情感 F</p>
+            </div>
+
+            <div class="type-card">
+                <span>J / P</span>
+                <h3>生活方式</h3>
+                <p>判斷 J / 感知 P</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 測驗區 -->
+    <section id="quiz" class="quiz-section hidden">
+
+        <p class="subtitle">PERSONALITY TEST</p>
+
+        <h2>找到真正的自己</h2>
+
+        <div class="quiz-box">
+
+            <div class="progress-info">
+                <span id="question-number">QUESTION 1 / 20</span>
+                <span id="progress-text">5%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+
+            <h3 id="question-title">問題載入中...</h3>
+
+            <div id="options" class="options"></div>
+
+            <button id="back-btn"
+                class="back-btn"
+                onclick="previousQuestion()">
+                ← 上一題
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- 結果區 -->
+    <section id="result" class="result-section hidden">
+
+        <p class="subtitle">YOUR PERSONALITY</p>
+
+        <h2>你的 MBTI 人格類型是...</h2>
+
+        <div class="result-card">
+
+            <div id="result-code" class="result-code"></div>
+
+            <div id="result-name" class="result-name"></div>
+
+            <div id="result-emoji" class="result-emoji"></div>
+
+            <p id="result-description"></p>
+
+            <div class="traits">
+                <h3>你的性格特點</h3>
+                <p id="result-traits"></p>
+            </div>
+
+            <div class="career">
+                <h3>適合探索的方向</h3>
+                <p id="result-career"></p>
+            </div>
+
+            <button class="main-btn" onclick="restartQuiz()">
+                再測驗一次 ↻
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- 頁尾 -->
+    <footer>
+        <p>DISCOVER YOUR MBTI ♡</p>
+        <p>Understand yourself, embrace your uniqueness.</p>
+        <p>本網站為非官方娛樂性測驗，結果僅供自我探索參考。</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+<
